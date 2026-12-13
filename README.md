@@ -7,17 +7,23 @@ Starter template for **Telegram Mini Apps** (React + Vite).
 - initData validation & auth
 - Telegram theme (light/dark) sync
 - MainButton / BackButton helpers
-- Payments (Telegram Stars) example
 - Haptic feedback & viewport helpers
+- Payments (Telegram Stars) example
 
 ## Quick start
 
 ```bash
-npm create vite@latest my-app -- --template react-ts
-# then copy src/ from this repo
 npm install
 npm run dev
 ```
+
+Open in Telegram via BotFather (Web App URL).
+
+## Project structure
+
+- `src/telegram.ts` — Telegram WebApp helpers
+- `src/App.tsx` — main component
+- `src/main.tsx` — entry point
 
 ## License
 
